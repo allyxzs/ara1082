@@ -1,0 +1,108 @@
+{
+  "buildings": [
+    {
+      "name": "Edifício Aurora",
+      "neighborhood": "Centro",
+      "year": 1962,
+      "use": "residential",
+      "condition": 3,
+      "floors": 14
+    },
+    {
+      "name": "Palácio do Comércio",
+      "neighborhood": "Centro",
+      "year": 1938,
+      "use": "commercial",
+      "condition": 2,
+      "floors": 6
+    },
+    {
+      "name": "Torre Central",
+      "neighborhood": "Centro",
+      "year": 2008,
+      "use": "office",
+      "condition": 5,
+      "floors": 28
+    },
+    {
+      "name": "Teatro das Arcadas",
+      "neighborhood": "Centro",
+      "year": 1925,
+      "use": "cultural",
+      "condition": 3,
+      "floors": 4
+    },
+    {
+      "name": "Residencial Ipê",
+      "neighborhood": "Jardim Azul",
+      "year": 2015,
+      "use": "residential",
+      "condition": 5,
+      "floors": 12
+    },
+    {
+      "name": "Mercado Jardim Azul",
+      "neighborhood": "Jardim Azul",
+      "year": 1987,
+      "use": "commercial",
+      "condition": 4,
+      "floors": 3
+    },
+    {
+      "name": "Escola Parque",
+      "neighborhood": "Jardim Azul",
+      "year": 1974,
+      "use": "public",
+      "condition": 3,
+      "floors": 5
+    },
+    {
+      "name": "Armazém 9",
+      "neighborhood": "Porto Velho",
+      "year": 1948,
+      "use": "industrial",
+      "condition": 1,
+      "floors": 3
+    },
+    {
+      "name": "Galpão das Docas",
+      "neighborhood": "Porto Velho",
+      "year": 1955,
+      "use": "industrial",
+      "condition": 2,
+      "floors": 2
+    },
+    {
+      "name": "Edifício Farol",
+      "neighborhood": "Porto Velho",
+      "year": 1979,
+      "use": "residential",
+      "condition": 2,
+      "floors": 18
+    },
+    {
+      "name": "Torre Mirante",
+      "neighborhood": "Alto da Serra",
+      "year": 2020,
+      "use": "office",
+      "condition": 5,
+      "floors": 32
+    },
+    {
+      "name": "Casa de Pedra",
+      "neighborhood": "Alto da Serra",
+      "year": 1910,
+      "use": "cultural",
+      "condition": 2,
+      "floors": 2
+    },
+    {
+      "name": "Condomínio Serra Alta",
+      "neighborhood": "Alto da Serra",
+      "year": 2001,
+      "use": "residential",
+      "condition": 4,
+      "floors": 9
+    }
+  ]
+}
